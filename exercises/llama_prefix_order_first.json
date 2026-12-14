@@ -1,0 +1,102 @@
+{
+  "layout": "order_first",
+  "stable_prefix_tokens": 7803,
+  "rows": [
+    {
+      "order_id": "A1",
+      "prompt_tokens": 7984,
+      "cached_tokens": 0,
+      "processed_tokens": 7984,
+      "prefill_ms": 62456.6,
+      "ttft_ms": 62465.6,
+      "hit": false
+    },
+    {
+      "order_id": "B2",
+      "prompt_tokens": 7984,
+      "cached_tokens": 4,
+      "processed_tokens": 7980,
+      "prefill_ms": 68412.1,
+      "ttft_ms": 68561.9,
+      "hit": false
+    },
+    {
+      "order_id": "C3",
+      "prompt_tokens": 7984,
+      "cached_tokens": 4,
+      "processed_tokens": 7980,
+      "prefill_ms": 68575.7,
+      "ttft_ms": 68736.4,
+      "hit": false
+    },
+    {
+      "order_id": "A1",
+      "prompt_tokens": 7984,
+      "cached_tokens": 7983,
+      "processed_tokens": 1,
+      "prefill_ms": 53.4,
+      "ttft_ms": 326.2,
+      "hit": true
+    },
+    {
+      "order_id": "B2",
+      "prompt_tokens": 7984,
+      "cached_tokens": 7983,
+      "processed_tokens": 1,
+      "prefill_ms": 102.4,
+      "ttft_ms": 245.7,
+      "hit": true
+    },
+    {
+      "order_id": "D4",
+      "prompt_tokens": 7984,
+      "cached_tokens": 4,
+      "processed_tokens": 7980,
+      "prefill_ms": 69513.7,
+      "ttft_ms": 69664.7,
+      "hit": false
+    },
+    {
+      "order_id": "E5",
+      "prompt_tokens": 7984,
+      "cached_tokens": 4,
+      "processed_tokens": 7980,
+      "prefill_ms": 64447.4,
+      "ttft_ms": 64614.7,
+      "hit": false
+    },
+    {
+      "order_id": "F6",
+      "prompt_tokens": 7984,
+      "cached_tokens": 4,
+      "processed_tokens": 7980,
+      "prefill_ms": 62920.9,
+      "ttft_ms": 63123.7,
+      "hit": false
+    },
+    {
+      "order_id": "G7",
+      "prompt_tokens": 7984,
+      "cached_tokens": 4,
+      "processed_tokens": 7980,
+      "prefill_ms": 63549.3,
+      "ttft_ms": 63722.3,
+      "hit": false
+    },
+    {
+      "order_id": "H8",
+      "prompt_tokens": 7984,
+      "cached_tokens": 4,
+      "processed_tokens": 7980,
+      "prefill_ms": 62275.3,
+      "ttft_ms": 62444.4,
+      "hit": false
+    }
+  ],
+  "hits": 2,
+  "misses": 8,
+  "token_hit_rate": 0.2003,
+  "ttft_ms_median": 63722.3,
+  "ttft_ms_max": 69664.7,
+  "ttft_ms_mean": 52390.6
+}
